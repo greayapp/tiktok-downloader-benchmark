@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:53:45.121Z",
+  "updated": "2026-12-09T20:46:13.558Z",
   "tools": {
     "snaptik.app": {
       "name": "SnapTik",
@@ -60,116 +60,116 @@
   },
   "2026q4": {
     "snaptik.app": {
-      "checks": 102,
-      "successes": 73,
+      "checks": 104,
+      "successes": 74,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "ssstik.io": {
-      "checks": 47,
-      "successes": 47,
+      "checks": 48,
+      "successes": 48,
       "blocked": 0,
-      "adWall": 55,
+      "adWall": 56,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "musicaldown.com": {
-      "checks": 102,
-      "successes": 97,
+      "checks": 104,
+      "successes": 99,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "tikmate.app": {
-      "checks": 14,
-      "successes": 5,
+      "checks": 16,
+      "successes": 6,
       "blocked": 0,
       "adWall": 88,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "savetik.co": {
-      "checks": 51,
+      "checks": 52,
       "successes": 0,
-      "blocked": 51,
+      "blocked": 52,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "ttdownloader.com": {
-      "checks": 102,
-      "successes": 50,
+      "checks": 104,
+      "successes": 51,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "tikwm.com": {
       "checks": 1,
       "successes": 0,
-      "blocked": 101,
+      "blocked": 103,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "lovetik.com": {
-      "checks": 102,
+      "checks": 104,
       "successes": 0,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "tiktokio.com": {
-      "checks": 102,
-      "successes": 89,
+      "checks": 104,
+      "successes": 91,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "tikdown.org": {
-      "checks": 102,
-      "successes": 43,
+      "checks": 104,
+      "successes": 44,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "tikcd.com": {
-      "checks": 102,
-      "successes": 94,
+      "checks": 104,
+      "successes": 96,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "indown.io": {
       "checks": 0,
       "successes": 0,
-      "blocked": 102,
+      "blocked": 104,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "ttsave.net": {
-      "checks": 102,
-      "successes": 63,
+      "checks": 104,
+      "successes": 64,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     },
     "gettikvideo.com": {
-      "checks": 102,
-      "successes": 90,
+      "checks": 104,
+      "successes": 92,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 51
+      "days": 52
     }
   }
 }
