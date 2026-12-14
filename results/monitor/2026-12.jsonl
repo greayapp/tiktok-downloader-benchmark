@@ -362,3 +362,31 @@
 {"date":"2026-12-13","tool":"ttsave.net","item":"P1","outcome":"success","to_file_ms":4821}
 {"date":"2026-12-13","tool":"gettikvideo.com","item":"V1","outcome":"success","to_file_ms":6923}
 {"date":"2026-12-13","tool":"gettikvideo.com","item":"P1","outcome":"success","to_file_ms":9478}
+{"date":"2026-12-14","tool":"snaptik.app","item":"V2","outcome":"success","to_file_ms":6958}
+{"date":"2026-12-14","tool":"snaptik.app","item":"P2","outcome":"failure","failure":"no file started within 60 s of clicking the download control"}
+{"date":"2026-12-14","tool":"ssstik.io","item":"V2","outcome":"ad-wall","failure":"the site requires watching an ad to continue (not done: SPEC.md §6.D)"}
+{"date":"2026-12-14","tool":"ssstik.io","item":"P2","outcome":"success","to_file_ms":5532}
+{"date":"2026-12-14","tool":"musicaldown.com","item":"V2","outcome":"success","to_file_ms":45175}
+{"date":"2026-12-14","tool":"musicaldown.com","item":"P2","outcome":"failure","failure":"1 file(s) are not readable images","to_file_ms":23245}
+{"date":"2026-12-14","tool":"tikmate.app","item":"V2","outcome":"success","to_file_ms":7166}
+{"date":"2026-12-14","tool":"tikmate.app","item":"P2","outcome":"failure","failure":"the result offers video but no photos option","notOffered":true}
+{"date":"2026-12-14","tool":"savetik.co","item":"V2","outcome":"failure","failure":"the site said: \"An error occurred, please try again.\""}
+{"date":"2026-12-14","tool":"savetik.co","item":"P2","outcome":"blocked","failure":"bot-protection challenge (not solved, SPEC.md §5.4)"}
+{"date":"2026-12-14","tool":"ttdownloader.com","item":"V2","outcome":"failure","failure":"no link box found"}
+{"date":"2026-12-14","tool":"ttdownloader.com","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tikwm.com","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tikwm.com","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"lovetik.com","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"lovetik.com","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tiktokio.com","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tiktokio.com","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tikdown.org","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tikdown.org","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tikcd.com","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"tikcd.com","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"indown.io","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"indown.io","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"ttsave.net","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"ttsave.net","item":"P2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"gettikvideo.com","item":"V2","outcome":"skipped","failure":"the test machine was offline"}
+{"date":"2026-12-14","tool":"gettikvideo.com","item":"P2","outcome":"skipped","failure":"the test machine was offline"}

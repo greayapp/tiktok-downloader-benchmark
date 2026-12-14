@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:43:36.538Z",
+  "updated": "2026-12-14T20:36:45.221Z",
   "tools": {
     "snaptik.app": {
       "name": "SnapTik",
@@ -60,52 +60,52 @@
   },
   "2026q4": {
     "snaptik.app": {
-      "checks": 112,
-      "successes": 79,
+      "checks": 114,
+      "successes": 80,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 56
+      "days": 57
     },
     "ssstik.io": {
-      "checks": 52,
-      "successes": 52,
+      "checks": 53,
+      "successes": 53,
       "blocked": 0,
-      "adWall": 60,
+      "adWall": 61,
       "notOffered": [],
-      "days": 56
+      "days": 57
     },
     "musicaldown.com": {
-      "checks": 112,
-      "successes": 105,
+      "checks": 114,
+      "successes": 106,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 56
+      "days": 57
     },
     "tikmate.app": {
-      "checks": 22,
-      "successes": 9,
+      "checks": 24,
+      "successes": 10,
       "blocked": 0,
       "adWall": 90,
       "notOffered": [],
-      "days": 56
+      "days": 57
     },
     "savetik.co": {
-      "checks": 56,
+      "checks": 57,
       "successes": 0,
-      "blocked": 56,
+      "blocked": 57,
       "adWall": 0,
       "notOffered": [],
-      "days": 56
+      "days": 57
     },
     "ttdownloader.com": {
-      "checks": 112,
+      "checks": 113,
       "successes": 54,
       "blocked": 0,
       "adWall": 0,
       "notOffered": [],
-      "days": 56
+      "days": 57
     },
     "tikwm.com": {
       "checks": 1,
