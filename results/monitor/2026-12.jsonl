@@ -782,3 +782,31 @@
 {"date":"2026-12-30","tool":"ttsave.net","item":"P8","outcome":"success","to_file_ms":161986}
 {"date":"2026-12-30","tool":"gettikvideo.com","item":"V8","outcome":"success","to_file_ms":5607}
 {"date":"2026-12-30","tool":"gettikvideo.com","item":"P8","outcome":"success","to_file_ms":8994}
+{"date":"2026-12-31","tool":"snaptik.app","item":"V9","outcome":"success","to_file_ms":4232}
+{"date":"2026-12-31","tool":"snaptik.app","item":"P9","outcome":"failure","failure":"no file started within 60 s of clicking the download control"}
+{"date":"2026-12-31","tool":"ssstik.io","item":"V9","outcome":"ad-wall","failure":"the site requires watching an ad to continue (not done: SPEC.md §6.D)"}
+{"date":"2026-12-31","tool":"ssstik.io","item":"P9","outcome":"success","to_file_ms":8538}
+{"date":"2026-12-31","tool":"musicaldown.com","item":"V9","outcome":"success","to_file_ms":8605}
+{"date":"2026-12-31","tool":"musicaldown.com","item":"P9","outcome":"failure","failure":"1 file(s) are not readable images","to_file_ms":27787}
+{"date":"2026-12-31","tool":"tikmate.app","item":"V9","outcome":"ad-wall","failure":"the site requires watching an ad to continue (not done: SPEC.md §6.D)"}
+{"date":"2026-12-31","tool":"tikmate.app","item":"P9","outcome":"ad-wall","failure":"the site requires watching an ad to continue (not done: SPEC.md §6.D)"}
+{"date":"2026-12-31","tool":"savetik.co","item":"V9","outcome":"failure","failure":"the site said: \"An error occurred, please try again.\""}
+{"date":"2026-12-31","tool":"savetik.co","item":"P9","outcome":"blocked","failure":"bot-protection challenge (not solved, SPEC.md §5.4)"}
+{"date":"2026-12-31","tool":"ttdownloader.com","item":"V9","outcome":"failure","failure":"no link box found"}
+{"date":"2026-12-31","tool":"ttdownloader.com","item":"P9","outcome":"failure","failure":"no link box found"}
+{"date":"2026-12-31","tool":"tikwm.com","item":"V9","outcome":"blocked","failure":"bot-protection challenge (not solved, SPEC.md §5.4)"}
+{"date":"2026-12-31","tool":"tikwm.com","item":"P9","outcome":"blocked","failure":"bot-protection challenge (not solved, SPEC.md §5.4)"}
+{"date":"2026-12-31","tool":"lovetik.com","item":"V9","outcome":"failure","failure":"the site said: \"Error: Could not get Video ID.\""}
+{"date":"2026-12-31","tool":"lovetik.com","item":"P9","outcome":"failure","failure":"the site said: \"Error: Could not get Video ID.\""}
+{"date":"2026-12-31","tool":"tiktokio.com","item":"V9","outcome":"success","to_file_ms":24026}
+{"date":"2026-12-31","tool":"tiktokio.com","item":"P9","outcome":"success","to_file_ms":10815}
+{"date":"2026-12-31","tool":"tikdown.org","item":"V9","outcome":"success","to_file_ms":14101}
+{"date":"2026-12-31","tool":"tikdown.org","item":"P9","outcome":"failure","failure":"the result offers video but no photos option","notOffered":true}
+{"date":"2026-12-31","tool":"tikcd.com","item":"V9","outcome":"success","to_file_ms":8141}
+{"date":"2026-12-31","tool":"tikcd.com","item":"P9","outcome":"success","to_file_ms":7363}
+{"date":"2026-12-31","tool":"indown.io","item":"V9","outcome":"blocked","failure":"bot-protection challenge after submit"}
+{"date":"2026-12-31","tool":"indown.io","item":"P9","outcome":"blocked","failure":"bot-protection challenge (not solved, SPEC.md §5.4)"}
+{"date":"2026-12-31","tool":"ttsave.net","item":"V9","outcome":"failure","failure":"no file started within 60 s of clicking the download control"}
+{"date":"2026-12-31","tool":"ttsave.net","item":"P9","outcome":"success","to_file_ms":33486}
+{"date":"2026-12-31","tool":"gettikvideo.com","item":"V9","outcome":"success","to_file_ms":7750}
+{"date":"2026-12-31","tool":"gettikvideo.com","item":"P9","outcome":"success","to_file_ms":18977}
